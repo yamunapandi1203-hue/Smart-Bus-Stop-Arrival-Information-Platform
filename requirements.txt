@@ -1,23 +1,6 @@
-Flask
-mysql-connector-python
-qrcode[pil]
-requests
-python-dotenv
-git 
-
-#Packages included
-Package	Purpose
-Flask	Backend web application
-mysql-connector-python	Connect Python to MySQL
-qrcode[pil]	Generate QR codes
-requests	Fetch information from external APIs
-python-dotenv	Load environment variables
-
-Flask
-mysql-connector-python
-qrcode[pil]
-requests
-python-dotenv
-rapidfuzz
-Flask-Mail
-Flask-Limiter
+Flask>=3.0,<4.0
+mysql-connector-python>=8.4,<10.0
+python-dotenv>=1.0,<2.0
+gunicorn>=22.0,<24.0
+requests>=2.31,<3.0
+qrcode[pil]>=7.4,<9.0
