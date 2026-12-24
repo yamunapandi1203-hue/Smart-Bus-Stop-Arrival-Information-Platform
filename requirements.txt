@@ -5,7 +5,7 @@ requests
 python-dotenv
 git 
 
-Packages included
+#Packages included
 Package	Purpose
 Flask	Backend web application
 mysql-connector-python	Connect Python to MySQL
